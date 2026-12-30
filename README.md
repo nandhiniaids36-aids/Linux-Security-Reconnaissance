@@ -1,2 +1,2 @@
-# Linux-Security-Reconnaissance
-Linux Security Tools and Reconnaissance Lab
+
+LINUX FUNDAMENTALS – PRACTICAL LAB DOCUMENTATION
